@@ -25,7 +25,7 @@ This wiki aims to explain the workings of the Burrows-Wheeler Transform (BWT) an
 ## Using the BWT.py Script
 - **Launching the Script**: 
 ```python
-`python3 python/BWT.py [--string "YourString"] [--pattern "YourPattern"] [--mismatch 0]`
+python3 python/BWT.py [--string "YourString"] [--pattern "YourPattern"] [--mismatch 0]
 ```
 - **Arguments** (all optional due to default values provided by the tool):
   - `--string`: The string to process. If not provided, a default string (typically a predefined ATP8 sequence) is used.
@@ -90,7 +90,7 @@ The interactive graph provided by Plotly not only allows for detailed analysis o
 - Using the string `"BANANA"` with the pattern `"NA"` and 1 mismatches.
     - Run : 
     ```python
-    `python3 python/BWT.py --string "BANANA" --pattern "NA" `
+    python3 python/BWT.py --string "BANANA" --pattern "NA"
     ```
     ![newplot-4](https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/679343f4-4080-4262-b203-a26b63ac855e)
 
@@ -98,7 +98,7 @@ The interactive graph provided by Plotly not only allows for detailed analysis o
 - Using the string [`seq.txt`](https://github.com/cgbaboua/Burrows-WheelerTransform/blob/main/examples/seq.txt) file with the pattern `"ATTC"` and 0 mismatch.
     - Run : 
     ```python
-    `python3 python/BWT.py --string examples/seq.txt --pattern "ATTC" --mismatch 0 `
+    python3 python/BWT.py --string examples/seq.txt --pattern "ATTC" --mismatch 0 
     ```
     ![newplot-5](https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/460c780e-c3d8-4f89-84c7-64dc13c2b3fd)
 
