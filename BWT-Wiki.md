@@ -15,10 +15,10 @@ This wiki aims to explain the workings of the Burrows-Wheeler Transform (BWT) an
 - **Input String**: `"BANANA"`
 - **Adding the character "$" at the end of the string**: `"BANANA$"`
 - **Rotations**: 
-<img width="61" alt="BWT" src="https://drive.google.com/file/d/1_nyD_TvsB1YlDI0M5uhnFdopVfsYbpw8/view?usp=share_link">
+<img width="61" alt="BWT" src="https://drive.google.com/uc?export=download&id=1_nyD_TvsB1YlDI0M5uhnFdopVfsYbpw8">
 
 - **Sorting**:
-<img width="61" alt="BWT_sorted" src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/7d5d72b3-67b4-4dbf-91fa-b3949d3e7c2d">
+<img width="61" alt="BWT_sorted" src="https://drive.google.com/uc?export=download&id=1pZl1ygltNInOEJqh5I6IhSjsw4RSM1Dd">
 
 - **BWT Result**: `"ANNB$AA"`
 
@@ -39,46 +39,47 @@ python3 python/BWT.py [--string "YourString"] [--pattern "YourPattern"] [--misma
 - **Opening the Graph**: The interactive HTML graph is automatically opened in the default web browser.
 - **Data Interpretation**:
   * Each line represents a pattern match in the string.
-![BWT_plot_BANANA 2](https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/a1dab955-6a07-4f2c-96b0-c322f4943c48)
+  ![BWT_plot_BANANA 2](https://drive.google.com/uc?export=download&id=1SDfQ2WY2cTv92NrzwB85hyO1dpCvoZ0w)
+
   * All positions of each match, are indicated in the graph when hovering over any letter of the match
 
 ### Interactive Features 
 The interactive graph provided by Plotly not only allows for detailed analysis of data points and patterns but also facilitates the management of large sequences with more than 70 characters or residues. Here’s how you can make the most of the graph's features:
   - **Hover Over Details**: Hovering over any letter in the graph displays detailed information about the match positions, providing a comprehensive understanding of the match locations within the string.
-<img width="1398" alt="BWT_plot_position" src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/88228794-5285-44cd-898f-91a0b3464ae1">
+<img width="1398" alt="BWT_plot_position" src="https://drive.google.com/uc?export=download&id=1JIOovqio3kaEGiNJkIjBfaTYlRE_8rjK">
 
   - **Zoom**: Click and drag to select a specific area of the graph for a detailed view.
-  <img src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/01a354f9-a1c9-40de-8c05-bc897cb2ca84" width="415" />
+  <img src="https://drive.google.com/uc?export=download&id=1S42-h4cBi9BnnA58chzAmDnlnFQ9Ydj1" width="415" />
 <p float="left">
-  <img src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/c44d298b-29c9-4fe4-8974-b7f0311f8321" width="400" /> 
-  <img src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/9c4d3b2a-8d8a-4b32-bb37-ac7ae73c8db0" width="400" />
+  <img src="https://drive.google.com/uc?export=download&id=1mbb0o5s_XS092WrxDF8vtBgkaUYv11Bq" width="400" /> 
+  <img src="https://drive.google.com/uc?export=download&id=1IKWS8fkubRkkRyDoQfeQoxuFT51LPRgm" width="400" />
 </p>
 
   - **Download plot as a PNG**: This option allows you to download the current view of the graph as a PNG image file, which can be saved to your device.
-<img width="415" alt="Capture d’écran 2023-11-30 à 11 37 20" src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/90ce12e8-1175-4481-8985-b9086e0b7525">
+<img width="415" alt="Capture d’écran 2023-11-30 à 11 37 20" src="https://drive.google.com/uc?export=download&id=1gfP7DdZnkdIJn9Co77d2Ka01GT2tLhk9">
 
   - **Reset Axes**: Click this to reset the graph to its initial view, undoing any zoom or pan actions you have taken.
-<img width="415" alt="Capture d’écran 2023-11-30 à 11 37 13" src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/d7027dfd-276d-4b7d-8b93-0d6ee1bc41dd">
+<img width="415" alt="Capture d’écran 2023-11-30 à 11 37 13" src="https://drive.google.com/uc?export=download&id=1-5vvP0QWRCNZugU1srPopb8Z7WXS1VR2">
 
   - **Autoscale**: This feature automatically adjusts the graph to fit the data points within the current view window.
-<img width="415" alt="Capture d’écran 2023-11-30 à 11 37 07" src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/c5e12e56-573a-4e4a-a1d0-c3f3cf9b0eca">
+<img width="415" alt="Capture d’écran 2023-11-30 à 11 37 07" src="https://drive.google.com/uc?export=download&id=1MDSFctHdtEkuuAf9EvUsruJ21JAVRsT7">
 
 
   - **Zoom Out**: Use this to decrease the magnification level of the graph, allowing you to see a larger area and more data points.
-<img width="415" alt="Capture d’écran 2023-11-30 à 11 37 03" src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/b607083f-60a8-4be8-bcb9-024973162014">
+<img width="415" alt="Capture d’écran 2023-11-30 à 11 37 03" src="https://drive.google.com/uc?export=download&id=1jiberoHxakToUwWIe70QXvoE134lzI3G">
 
   - **Zoom In**: This allows you to increase the magnification level of the graph, focusing on a smaller area in more detail.
-<img width="415" alt="Capture d’écran 2023-11-30 à 11 36 57" src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/f28449b7-fb1a-40cf-891a-e70aa784ed6a">
+<img width="415" alt="Capture d’écran 2023-11-30 à 11 36 57" src="https://drive.google.com/uc?export=download&id=1-iCLDvzzFBL1z5nZ_JLXR2mQXYSBRfTE">
 
   - **Pan**: Click and drag to move the entire graph display area in any direction to view different parts of the data.
-<img width="415" alt="Capture d’écran 2023-11-30 à 11 36 51" src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/5a5489ae-fbac-482c-867c-fedcafc52dc8">
+<img width="415" alt="Capture d’écran 2023-11-30 à 11 36 51" src="https://drive.google.com/uc?export=download&id=1pam1nvO1e9PZ8sMMod2dwjaM9dHFI7S9">
 
 
 - **Axis Manipulation**: 
   - The left and right arrow icons allow you to expand or compress the space between data points along the axis.
-    ![test](https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/eebf2197-0ce5-4f19-8908-beb27b74ab6c)
+    ![test](https://drive.google.com/uc?export=download&id=1kKEnLRTJ9jn4cDQl5rHaO5b2sK5IcOhV)
   - The double arrow icon enables panning along the axis, useful for navigating through the data sequence.
-    ![flechedouble](https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/263610e8-83d0-4f1d-99da-8d905f6d3e0e)
+    ![flechedouble](https://drive.google.com/uc?export=download&id=1FUv5AFOLCCr_okJMKEFCiq0jzWRigbgm)
 
 
 > These features ensure that you can tailor the graph to your specific needs, whether you are looking to get an overview of the entire sequence or delve into a detailed analysis of a particular segment.
@@ -92,7 +93,8 @@ The interactive graph provided by Plotly not only allows for detailed analysis o
     ```python
     python3 python/BWT.py --string "BANANA" --pattern "NA"
     ```
-    ![newplot-4](https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/679343f4-4080-4262-b203-a26b63ac855e)
+
+    ![newplot-4](https://drive.google.com/uc?export=download&id=1f-gUWclc54gjQDKbXe_f_Zsi--keshyg)
 
     
 - Using the string [`seq.txt`](https://github.com/cgbaboua/Burrows-WheelerTransform/blob/main/examples/seq.txt) file with the pattern `"ATTC"` and 0 mismatch.
@@ -100,7 +102,8 @@ The interactive graph provided by Plotly not only allows for detailed analysis o
     ```python
     python3 python/BWT.py --string examples/seq.txt --pattern "ATTC" --mismatch 0 
     ```
-    ![newplot-5](https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/460c780e-c3d8-4f89-84c7-64dc13c2b3fd)
+
+    ![newplot-5](https://drive.google.com/uc?export=download&id=1TjqDn54TwUGdPRd5YpJNf72Op9--bFQ1)
 
 
 
