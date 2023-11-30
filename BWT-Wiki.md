@@ -15,7 +15,7 @@ This wiki aims to explain the workings of the Burrows-Wheeler Transform (BWT) an
 - **Input String**: `"BANANA"`
 - **Adding the character "$" at the end of the string**: `"BANANA$"`
 - **Rotations**: 
-<img width="61" alt="BWT" src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/0666215c-dd5b-426a-bffa-22bc734b4171">
+<img width="61" alt="BWT" src="https://drive.google.com/file/d/1_nyD_TvsB1YlDI0M5uhnFdopVfsYbpw8/view?usp=share_link">
 
 - **Sorting**:
 <img width="61" alt="BWT_sorted" src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/7d5d72b3-67b4-4dbf-91fa-b3949d3e7c2d">
