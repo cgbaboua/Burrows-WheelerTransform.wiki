@@ -42,7 +42,7 @@ This wiki aims to explain the workings of the Burrows-Wheeler Transform (BWT) an
 ![BWT_plot_BANANA 2](https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/a1dab955-6a07-4f2c-96b0-c322f4943c48)
   * All positions of each match, are indicated in the graph when hovering over any letter of the match
 
-### Interactive Features :
+### Interactive Features 
 The interactive graph provided by Plotly not only allows for detailed analysis of data points and patterns but also facilitates the management of large sequences with more than 70 characters or residues. Here’s how you can make the most of the graph's features:
   - **Hover Over Details**: Hovering over any letter in the graph displays detailed information about the match positions, providing a comprehensive understanding of the match locations within the string.
 <img width="1398" alt="BWT_plot_position" src="https://github.com/cgbaboua/Burrows-WheelerTransform/assets/126196848/88228794-5285-44cd-898f-91a0b3464ae1">
